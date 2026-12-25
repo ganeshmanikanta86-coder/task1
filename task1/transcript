@@ -1,0 +1,41 @@
+# ERROR: No extended dataflow license exists
+# do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:24:28 on Dec 25,2026
+# vlog -reportprogress 300 design.v "+acc" 
+# -- Compiling module prav
+# 
+# Top level modules:
+# 	prav
+# End time: 12:24:28 on Dec 25,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:24:28 on Dec 25,2026
+# vlog -reportprogress 300 tastbench.v 
+# -- Compiling module tastbanch
+# 
+# Top level modules:
+# 	tastbanch
+# End time: 12:24:28 on Dec 25,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim tastbanch 
+# Start time: 12:24:28 on Dec 25,2026
+# Loading work.tastbanch
+# Loading work.prav
+# reset=0;enable=0;input_a=0;input_b=0;out=0
+# reset=0;enable=0;input_a=0;input_b=1;out=0
+# reset=0;enable=0;input_a=1;input_b=0;out=0
+# reset=0;enable=0;input_a=1;input_b=1;out=0
+# reset=0;enable=1;input_a=0;input_b=0;out=0
+# reset=0;enable=1;input_a=0;input_b=1;out=0
+# reset=0;enable=1;input_a=1;input_b=0;out=0
+# reset=0;enable=1;input_a=1;input_b=1;out=1
+# reset=1;enable=0;input_a=0;input_b=0;out=0
+# reset=1;enable=0;input_a=0;input_b=1;out=0
+# reset=1;enable=0;input_a=1;input_b=0;out=0
+# reset=1;enable=0;input_a=1;input_b=1;out=0
+# reset=1;enable=1;input_a=0;input_b=0;out=0
+# reset=1;enable=1;input_a=0;input_b=0;out=0
+# reset=1;enable=1;input_a=1;input_b=0;out=0
+# reset=1;enable=1;input_a=1;input_b=1;out=0
